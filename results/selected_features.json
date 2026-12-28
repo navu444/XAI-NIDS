@@ -1,0 +1,25 @@
+{
+  "best_k": 20,
+  "features": [
+    "Destination Port",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "min_seg_size_forward",
+    "Fwd IAT Std",
+    "Bwd Packets/s",
+    "Bwd Packet Length Mean",
+    "Fwd IAT Min",
+    "Bwd Packet Length Min",
+    "Packet Length Mean",
+    "Bwd Packet Length Std",
+    "PSH Flag Count",
+    "Total Length of Bwd Packets",
+    "Bwd IAT Std",
+    "Fwd Packet Length Max",
+    "Flow IAT Min",
+    "Fwd Header Length",
+    "Packet Length Std",
+    "Fwd IAT Total",
+    "Total Length of Fwd Packets"
+  ]
+}
